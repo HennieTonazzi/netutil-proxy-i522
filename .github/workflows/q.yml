@@ -1,5 +1,6 @@
 name: q
 on:
+  workflow_dispatch:
   push:
     paths:
       - urls.json
